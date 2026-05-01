@@ -68,7 +68,7 @@ SPEAKER NAME: utterance text
 ANOTHER SPEAKER: utterance text
 ```
 
-- Speaker labels must be ALL CAPS (e.g. `HOST`, `CORRESPONDENT`, `INTERVIEWER`)
+- Speaker labels must be ALL CAPS (e.g. `SPEAKER1`, `SPEAKER2`)
 - Section markers are `[anything in brackets]`
 - Blank lines and unrecognized lines are skipped
 - Custom formats can be handled with `--speaker-pattern` and `--section-pattern`
