@@ -1,0 +1,21 @@
+[INTRO]
+
+HOST: Welcome to the show. Today we're talking about the future of voice technology.
+
+GUEST: Thanks for having me. It's a fascinating space right now.
+
+[SEGMENT 1]
+
+HOST: So where do you think things are headed over the next few years?
+
+GUEST: I think we'll see voice become the primary interface for a lot of everyday tasks — not just assistants, but real workflows.
+
+HOST: That's an interesting point. Do you think people are ready for that shift?
+
+GUEST: Honestly, I think they already are. The friction has mostly been on the technology side, not the human side.
+
+[OUTRO]
+
+HOST: Great insights. Thanks for joining us today.
+
+GUEST: My pleasure. Thanks for having me.
